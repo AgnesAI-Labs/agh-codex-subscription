@@ -1,0 +1,47 @@
+{
+  "name": "agh-codex-subscription",
+  "version": "3.4.0",
+  "description": "ChatGPT/Codex subscription playbook for AGH: account and OAuth readiness, quota reading freshness, rounded runway estimate, run-out risk bands and response preferences over a local subscription snapshot",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE",
+    "skills/codex-subscription/SKILL.md"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "keywords": [
+    "agh-plugin",
+    "chatgpt",
+    "codex",
+    "subscription",
+    "oauth",
+    "quota",
+    "runway",
+    "forecast"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Codex subscription",
+          "summary": "The ChatGPT/Codex subscription playbook: account, quota freshness, runway risk and preferences over a local snapshot.",
+          "description": "Ships the durable, host-independent part of the upstream subscription plugin as one AGH skill: how to read a local subscription snapshot (accounts, OAuth readiness, quota readings, exhaustion forecast, saved response preferences), judge reading freshness, round runway estimates and present run-out risk bands without signing in, refreshing tokens or contacting a provider."
+        },
+        "id": "ext:agh-codex-subscription/main"
+      }
+    ],
+    "provides": [
+      "skills"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-codex-subscription",
+  "version": "3.4.0",
+  "canonicalId": "npm:dsh-codex-subscription@3.4.0",
+  "originRepo": "WSL043/dsh-codex-subscription",
+  "sourceDigest": "sha256:cf8b6d1d921970b87581657bf5e9779ae1e1b9484930ef390cb53f135cea1bce",
+  "candidateDigest": "sha256:0f137c92480cd068165f4d0464a5a2f0ec5f67667b2ec01e6a73276eca7b9a33",
+  "updatedAt": "2026-12-19T13:17:51.132Z"
+}
